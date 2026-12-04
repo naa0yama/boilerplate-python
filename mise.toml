@@ -10,7 +10,7 @@
 actionlint = "1.7.12"
 dprint = "0.66.0"
 ghalint = "1.6.0"
-tmux = "3.6a"
+tmux = "3.8"
 usage = "3.6.0"
 uv = "latest"
 zizmor = "1.30.1"
